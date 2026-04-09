@@ -1,0 +1,63 @@
+<html>
+  <head>
+    <title>Lab 3</title>
+    <link rel="stylesheet" href="lab3.css" />
+  </head>
+  <body>
+    <!-- Header -->
+    <header id="bar">
+      <h1>Lab 3 - Rock Paper Scissors</h1>
+    </header>
+
+    <!-- Nav section -->
+    <nav id="main-nav">
+      <ul>
+        <li><a href="https://finance.yahoo.com/">Yahoo Finance</a></li>
+        <li><a href="https://gemini.google.com/app">Gemini</a></li>
+        <li><a href="https://testudo.umd.edu/">Testudo</a></li>
+      </ul>
+    </nav>
+
+    <!-- the whole body contianer -->
+
+    <div class="main-container">
+      <!-- main content area -->
+      <div class="content-area">
+        <!-- form in content area -->
+        <h1>Please choose one of the following.</h1>
+        <form>
+          <label for="name">Name:</label>
+          <input type="text" id="name" required />
+          <br />
+          <label for="game">Your Choice:</label>
+          <select id="game">
+            <option value="rock">Rock</option>
+            <option value="paper">Paper</option>
+            <option value="scissors">Scissors</option>
+          </select>
+          <br />
+          <input type="submit" value="Submit" />
+        </form>
+      </div>
+
+      <!-- This is the sidebar -->
+      <aside id="rules">
+        <h1>Rules</h1>
+        <h1>You must choose Rock, Paper, or Scissors</h1>
+        <h1>The combos are as follows:</h1>
+        <form>
+          <ul>
+            <li>Rock beats scissors</li>
+            <li>Scissors beats paper</li>
+            <li>Paper beats rock</li>
+          </ul>
+        </form>
+      </aside>
+    </div>
+
+    <!-- footer section -->
+    <footer id="bar">
+      <p>This is my footer, could be more interesting</p>
+    </footer>
+  </body>
+</html>
